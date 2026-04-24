@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estadísticas | Estacionamiento UC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="site-header">
+            <div class="header-top">
+                <div class="logo-container">
+                    <div class="logo-icon"></div>
+                    <h1>Universidad Continental</h1>
+                </div>
+                <h2>Estacionamiento Inteligente</h2>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Mapa en Vivo</a></li>
+                    <li><a href="estadisticas.html" class="active">Estadísticas</a></li>
+                    <li><a href="reglamento.html">Reglamento</a></li>
+                    <li><a href="soporte.html">Soporte</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="content-section card">
+                <h3>Análisis de Afluencia Universitaria</h3>
+                <p>Basado en los datos que los sensores han recopilado y promediado de manera precisa durante el último semestre académico, hemos identificado patrones clave en el uso diario y la ocupación de las zonas de parqueo de los diferentes pabellones de la Universidad Continental. Conocer esta información le permitirá planificar mejor sus horarios de llegada.</p>
+                
+                <div class="stats-insights">
+                    <div class="insight">
+                        <h4>Análisis Matutino</h4>
+                        <p>La mayor concentración de vehículos ocurre innegablemente entre las 09:00 AM y las 11:30 AM debido al cruce de horarios entre los turnos regulares y los laboratorios de ciencias de las diferentes facultades de la universidad.</p>
+                    </div>
+                    <div class="insight">
+                        <h4>Análisis Vespertino</h4>
+                        <p>A partir de las 04:00 PM se observa una liberación progresiva de los espacios. Este rango horario es considerado el momento más óptimo e ideal para encontrar un buen lugar de estacionamiento muy cerca a los pabellones principales y bibliotecas.</p>
+                    </div>
+                </div>
+                
+                <h4 style="margin-top: 3rem;">Ocupación Promedio Diaria</h4>
+                <div class="chart-placeholder">
+                    <div class="bar" style="height: 20%;"><span class="bar-label">07:00</span></div>
+                    <div class="bar" style="height: 45%;"><span class="bar-label">08:00</span></div>
+                    <div class="bar peak" style="height: 85%;"><span class="bar-label">09:00</span></div>
+                    <div class="bar peak" style="height: 95%;"><span class="bar-label">10:00</span></div>
+                    <div class="bar peak" style="height: 80%;"><span class="bar-label">11:00</span></div>
+                    <div class="bar" style="height: 65%;"><span class="bar-label">12:00</span></div>
+                    <div class="bar" style="height: 50%;"><span class="bar-label">13:00</span></div>
+                    <div class="bar" style="height: 70%;"><span class="bar-label">14:00</span></div>
+                    <div class="bar" style="height: 40%;"><span class="bar-label">15:00</span></div>
+                    <div class="bar" style="height: 25%;"><span class="bar-label">16:00</span></div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Universidad Continental. Facultad de Ingeniería.</p>
+        </footer>
+    </div>
+</body>
+</html>

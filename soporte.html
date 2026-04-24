@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soporte | Estacionamiento UC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="site-header">
+            <div class="header-top">
+                <div class="logo-container">
+                    <div class="logo-icon"></div>
+                    <h1>Universidad Continental</h1>
+                </div>
+                <h2>Estacionamiento Inteligente</h2>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Mapa en Vivo</a></li>
+                    <li><a href="estadisticas.html">Estadísticas</a></li>
+                    <li><a href="reglamento.html">Reglamento</a></li>
+                    <li><a href="soporte.html" class="active">Soporte</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <div class="support-layout">
+                <section class="content-section card">
+                    <h3>Centro de Reportes</h3>
+                    <p>¿Experimentaste recientemente algún dolor de cabeza durante tu proceso de parqueo? ¿Deseas comunicar una sugerencia, pedir un permiso temporal o notificar un inconveniente? Nuestro equipo de administración y seguridad del campus te leerá lo antes posible. Completa el siguiente formulario para generar tu reporte formal.</p>
+                    
+                    <form class="support-form" onsubmit="event.preventDefault(); alert('¡Formulario enviado correctamente! Un agente atenderá su solicitud pronto.'); this.reset();">
+                        <div class="form-group">
+                            <label for="nombres">Nombres y Apellidos Completos</label>
+                            <input type="text" id="nombres" placeholder="Ingrese sus nombres y apellidos" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="tipo">Tipo de Usuario que Reporta</label>
+                            <select id="tipo" required>
+                                <option value="">Seleccione una categoría válida...</option>
+                                <option value="estudiante">Estudiante / Alumno Regular</option>
+                                <option value="docente">Docente / Catedrático / Investigador</option>
+                                <option value="administrativo">Personal Administrativo</option>
+                                <option value="visitante">Visitante Externo Identificado</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="motivo">Motivo Principal del Reporte</label>
+                            <select id="motivo" required>
+                                <option value="">Seleccione el tipo de trámite a realizar...</option>
+                                <option value="incidente">Notificar daño a un vehículo provocado por terceros</option>
+                                <option value="objeto">Entrega o solicitud de objeto perdido en garaje</option>
+                                <option value="carnet">Problema técnico en el lector de carnet o parquímetro</option>
+                                <option value="pase">Solicitud formal de un pase estacionario temporal</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensaje">Descripción Detallada</label>
+                            <textarea id="mensaje" rows="6" placeholder="Brinde una descripción comprensiva de su situación. Es útil si provee modelo de vehículo, número de matrícula o ubicación del cajón afectado." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit">Enviar Solicitud al Sistema</button>
+                    </form>
+                </section>
+
+                <aside>
+                    <section class="content-section card faq-section">
+                        <h3>Preguntas Frecuentes</h3>
+                        <p style="margin-bottom: 1.5rem;">Antes de remitir su ticket, le instamos a revisar si su consulta particular se encuentra cubierta por las preguntas frecuentes de nuestra comunidad a continuación.</p>
+                        
+                        <div class="faq-item">
+                            <h4>¿Qué sucede si dejo mi auto después del cierre?</h4>
+                            <p>Los vehículos que permanezcan en las instalaciones después de las 10:30 PM sin haber gestionado una notificación y autorización previa, serán inmovilizados sin excepción. El propietario estará obligado a firmar un acta de compromiso formal en la misma jefatura de operaciones internas al día siguiente.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Olvidé mi fotocheck, ¿me permiten el pase?</h4>
+                            <p>Negativo. Según nuestro protocolo institucional, el acceso mediante talanquera requiere de su acreditación obligatoria. En este escenario, sugerimos estacionar el vehículo en las zonas exteriores y tramitar su ingreso como transeúnte.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>¿Aceptan visitas no registradas académicamente?</h4>
+                            <p>Solo en caso se justifique una reunión formalmente agendada con un pabellón o área en específico, y siempre informando esto por adelantado.</p>
+                        </div>
+                    </section>
+                </aside>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Universidad Continental. Facultad de Ingeniería.</p>
+        </footer>
+    </div>
+</body>
+</html>
